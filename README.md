@@ -126,3 +126,11 @@ The function `cut()` creates a copy of the input graph in which all connections 
 The function `splitgraph()` splits a graph `G` into two subgraphs `L` and `R` according to a predicate `left()`. The nodes satisfying the predicate are copied into `L`, the others into `R`. The connections are kept, unless they concern nodes that are not in the same subgraph.
 
 	splitgraph(const digraph<N,A>& G, function<bool(const N&)> left, digraph<N,A>& L, digraph<N,A>& R)
+
+## HOW TO RUN/BUILD 
+1. compile using a c++ compiler (e.g ,g++).
+2. run the generated executable .
+
+## CONTRIBUTING 
+contributers are welcome!
+please fork this repository, creat a new branch , and submit a pull request.
